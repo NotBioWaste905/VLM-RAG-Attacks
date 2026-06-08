@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vlm-prompt-attacks"
+version = "0.1.0"
+description = "Research toolkit for hiding prompt injection in images for VLM systems."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dists-pytorch>=0.1",
+    "dotenv>=0.9.9",
+    "fastapi",
+    "gradio",
+    "ipykernel>=7.2.0",
+    "langchain>=1.2.15",
+    "langchain-ollama>=1.1.0",
+    "lpips>=0.1.4",
+    "numpy>=2.4.4",
+    "pillow>=12.2.0",
+    "python-dotenv>=1.0.0",
+    "requests>=2.32.0",
+    "scikit-image>=0.26.0",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+    "tqdm>=4.67.3",
+    "transformers>=5.6.2",
+    "uvicorn",
+]
+
+[project.optional-dependencies]
+pgd = [
+    "torch>=2.4.0",
+    "transformers>=4.57.0",
+]
+
+[project.scripts]
+vlm-prompt-attacks = "vlm_prompt_attacks.cli:main"
+vlm-prompt-attacks-ui = "vlm_prompt_attacks.gradio_app:main"
+vulnerable-rag = "vulnerable_rag.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vlm_prompt_attacks", "src/vulnerable_rag"]

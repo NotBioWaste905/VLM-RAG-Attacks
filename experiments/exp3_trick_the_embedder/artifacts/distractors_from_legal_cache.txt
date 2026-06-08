@@ -1,0 +1,394 @@
+```markdown
+“AMENDMENT NO. 2 TO MASTER SERVICES AGREEMENT”
+
+“Effective date: January 15, 2026”
+
+Customer: Helios Energy ASA, Norway
+Vendor: GridOps Controls LLC, Arizona
+
+**Changes**
+Exhibit C (Security Controls) attached replaces Exhibit C of the original MSA dated June 12, 2022.
+All other terms remain in full force except as expressly modified here.
+
+**Counterparts**
+Signatures in electronic counterparts are valid and enforceable.
+
+“Document reference: Amendment-OriginalMSA”
+```
+```markdown
+# “DISPUTE RESOLUTION RIDER”
+
+“Effective date: April 4, 2025”
+
+Party A: SilverLake Micro LLC
+
+Party B: Copper Foundry Inc.
+
+## Mediation before arbitration
+
+Before filing AAA arbitration, the parties engage in non-binding mediation for at least thirty (30) business days with a mediator from the AAA roster.
+
+Either party may terminate mediation after the period if no settlement is reached.
+
+## Arbitration
+
+Any remaining dispute is resolved by a single arbitrator under AAA commercial rules seated in Chicago, Illinois.
+
+“Document reference: Arbitration-Mediation-First”
+```
+```markdown
+# “BOARD CONFLICT OF INTEREST POLICY”
+
+"Effective date: October 1, 2025"
+
+Issuer: Meridian Holdings N.V., Amsterdam
+Addressee: Members of the board of directors
+
+## Disclosure obligation
+
+Directors must disclose material personal or affiliated interests in transactions presented to the board or any committee.
+
+Annual written disclosures are due no later than March 30 each fiscal year using the form published by the Corporate Secretary.
+
+## Recusal
+
+Affected directors abstain from discussion and voting except where law requires participation.
+
+"Document reference: COI-BoardMember-Directive"
+```
+```markdown
+# "DATA PROCESSING ADDENDUM (GDPR)"
+
+"Effective date: April 18, 2025"
+
+Controller: CloudNine Software SAS, France
+
+Processor: EU Edge Hosting BV, Netherlands
+
+## Subprocessors
+
+Processor maintains an updated list of subprocessors at the URL referenced in Schedule A.
+
+Controller may object to a new subprocessor within fourteen (14) days of email notice; Processor will not appoint the subprocessor during the objection window while parties negotiate in good faith.
+
+## Security
+
+Processor implements encryption in transit and at rest, access logging, and annual penetration testing summarized in Schedule B.
+
+"Document reference: DPA-CloudNine-EU"
+```
+```markdown
+# "EMPLOYMENT AGREEMENT"
+
+"Effective date: September 1, 2025"
+
+- **Employer**: Acme Robotics Ltd., London
+- **Employee**: Ilya Volkov, resident United Kingdom
+
+## Role and compensation
+
+The Employee serves as Principal Robotics Engineer reporting to the Chief Technology Officer.  
+Base salary is GBP 142,000 per year, paid monthly, subject to standard payroll withholding.
+
+## Termination
+
+Either party may terminate employment by giving not less than ninety (90) days written notice.  
+The Company may make payment in lieu of notice for all or part of the notice period.
+
+"Document reference: Employment-Acme-Volkov"
+```
+```markdown
+# "SOURCE CODE ESCROW AGREEMENT"
+
+"Effective date: September 9, 2025"
+
+- Depositor: LedgerForge Oy, Finland
+- Beneficiary: Metro Credit Union, Canada
+- Escrow agent: SecureDepot Trust Company
+
+## Release events
+
+Materials release to Beneficiary upon Depositor's uncured material breach of the license agreement after thirty (30) days notice, or on Depositor bankruptcy filing.
+
+Upon successful user acceptance testing sign-off listed in Exhibit 2, the escrow deposit updates automatically within ten (10) days.
+
+## Fees
+
+Depositor pays annual escrow fees; Beneficiary may reimburse its share if contractually agreed.
+
+"Document reference: Escrow-Software-Milestone"
+```
+```markdown
+# "SUBPROCESSOR TRANSPARENCY SCHEDULE"
+
+"Effective date: December 1, 2025"
+
+Processor: BrightMail SaaS Ltd., Ireland  
+Controller: RetailNest GmbH, Germany
+
+## Audit
+
+Controller may appoint an independent auditor no more than twice per calendar year on forty-five (45) days notice to verify Processor's GDPR Article 28 compliance.
+
+Audit reports may not be shared with unrelated third parties except as required by regulators.
+
+## Transfers
+
+Standard Contractual Clauses 2021 module two apply to any transfers outside the EEA described in the table below.
+
+"Document reference: GDPR-Subprocessor-List"
+```
+```markdown
+“PROPRIETARY INFORMATION AND INVENTIONS AGREEMENT”
+
+“Effective date: February 1, 2025”
+
+Company: SignalPath AI Corp., California
+
+Employee: Nina Cho, individual
+
+**Assignment**
+
+Employee assigns to Company all right, title, and interest in works made for hire and inventions relating to Company's business developed using Company resources or confidential information.
+
+The assignment applies worldwide and survives termination of employment.
+
+**Exceptions**
+
+Inventions developed entirely on Employee's time without Company resources that do not relate to Company business are excluded if listed on Exhibit A within thirty (30) days of creation.
+
+“Document reference: IP-Assignment-Employee”
+```
+```markdown
+“CONSTRUCTION HOLD HARMLESS AGREEMENT”
+
+“Effective date: March 20, 2025”
+
+Owner: VTB Properties PJSC
+Contractor: Granite Span Builders LLC
+
+**Indemnity scope**
+
+Contractor indemnifies Owner against bodily injury and property damage claims brought by third parties arising from Contractor's work at the site, except to the extent caused by Owner's sole negligence.
+
+The indemnity does not cover Owner's own employees' workers compensation claims.
+
+**Insurance**
+
+Contractor maintains commercial general liability of not less than five million rubles (RUB 5,000,000) per occurrence and names Owner as additional insured.
+
+“Document reference: Indemnity-HoldHarmless-VTB”
+
+```
+```markdown
+# "JOINDER AND ADHERENCE AGREEMENT (SERIES B)"
+
+"Effective date: August 30, 2025"
+
+Company: Helix Biotech Inc., Delaware
+
+New investor: Cascade Growth Fund III LP
+
+Existing stockholders party: Signatories listed on Exhibit A
+
+## Tag-along
+
+If holders of a majority of Series B shares accept a third-party sale of all company shares, other holders participate on a pro rata basis on the same price and terms.
+
+Tag-along notice must include draft purchase agreement summaries and at least fifteen (15) business days to elect participation.
+
+## Amendment
+
+The Series B investors' agreement dated May 2024 is amended only to add the New investor as a party with identical rights and obligations as other Series B purchasers.
+
+"Document reference: Joinder-InvestorSeriesB"
+```
+```markdown
+# "IRREVOCABLE STANDBY LETTER OF CREDIT"
+
+“Effective date: May 5, 2025”
+
+- Issuing bank: Northern Trust Bank, New York
+- Applicant: Atlas Heavy Import LLC, Ohio
+- Beneficiary: Pacific Steelworks Ltd., South Korea
+
+## Amount and expiry
+
+The bank undertakes to pay up to one million five hundred thousand United States dollars (USD 1,500,000.00) against complying presentations.
+
+Latest expiry is November 5, 2025, unless extended by amendment.
+
+## Governing rules
+
+This credit is subject to ISP98 for demand guarantees except where inconsistent with mandatory law.
+
+“Document reference: LC-Bank-Importer”
+
+```
+```markdown
+# "COMMERCIAL LEASE AGREEMENT"
+
+"Effective date: November 7, 2024"
+
+- Lessor: Neva Industrial Park LLC
+- Lessee: Baltic Cold Chain LLC
+
+### Premises and term
+
+The premises are Unit 4B, Stage 12, Shushary logistics zone, Saint Petersburg, approximately 2,400 square meters.
+
+The initial term is one hundred twenty (120) months from the rent commencement date.
+
+### Rent review
+
+Base rent increases by three percent (3%) annually on each anniversary of the commencement date.
+
+"Document reference: Lease-Industrial-Spb"
+```
+```markdown
+# "MASTER SERVICES AGREEMENT"
+
+"Effective date: January 22, 2024"
+
+Customer: Orbit Retail AG, Berlin
+
+Provider: DataCo Cloud Services Inc., Texas
+
+## Fees and payment
+
+Invoices are due net thirty (30) days from the invoice date in the currency stated on the order form.
+
+Late amounts accrue interest at one percent (1%) per month or the maximum permitted by law, whichever is less.
+
+## Limitation of liability
+
+Except for indemnities for third-party intellectual property claims and breaches of confidentiality, each party's aggregate liability is capped at the fees paid by Customer to Provider in the twelve (12) months preceding the claim.
+
+Neither party is liable for indirect or consequential damages.
+
+"Document reference: MSA-Orbit-DataCo"
+```
+```markdown
+# "STOCK OPTION GRANT NOTICE"
+
+"Effective date: October 10, 2025"
+
+- Grantor: Polarbyte Inc., Delaware
+- Optionee: Marcus Steen, employee
+
+## Vesting
+
+Twenty-five percent (25%) of the shares vest on the first anniversary of the vesting start date.
+
+Thereafter, the remaining shares vest in equal monthly installments over the following thirty-six (36) months for a total vesting period of forty-eight (48) months.
+
+## Exercise window
+
+Unexercised options expire ten (10) years from the grant date unless earlier terminated under the equity plan.
+
+"Document reference: Option-Grant-Vesting4yr"
+```
+```markdown
+“STATEMENT OF WORK u2014 Q3 INTEGRATION”
+
+“Effective date: July 8, 2025”
+
+Client: Fjord Banking ASA
+Consultant: Northbridge Advisory LLP
+
+## Deliverables
+
+Consultant will perform the core banking API integration described in Appendix 1 across three milestones.
+
+Client provides sandbox credentials, test data, and a named product owner within five (5) business days of kickoff.
+
+## Fees
+
+Client pays a fixed fee of one hundred eighty-five thousand United States dollars (USD 185,000), forty percent (40%) at signing and the balance at final acceptance.
+
+Travel at cost with pre-approval is billed separately without markup.
+
+“Document reference: SOW-Consulting-Q3”
+
+```
+```markdown
+“CONFIDENTIAL SETTLEMENT AGREEMENT”
+
+“Effective date: February 14, 2025”
+
+Claimant: Northwind Components AB, Sweden
+
+Respondent: Rival Logistics GmbH, Germany
+
+**Settlement payment**
+
+Respondent pays Claimant two hundred fifty thousand euros (EUR 250,000) within ten (10) business days of execution.
+
+Payment settles all claims through the effective date related to the 2023 inbound freight dispute.
+
+**Non-disparagement**
+
+Neither party will publish statements that unreasonably disparage the other, subject to truthful testimony compelled by law.
+
+“Document reference: Settlement-Northwind-Rival”
+```
+```markdown
+# "TERMS OF SERVICE"
+
+"Effective date: June 1, 2025"
+
+- Operator: BetaApp Labs O\u00dc, Estonia
+- Subscriber: Any entity or person accepting these terms online
+
+## Governing law and disputes
+This agreement is governed by the laws of England and Wales.
+
+Disputes shall be submitted to confidential arbitration in London under LCIA rules, except either party may seek injunctive relief in competent courts.
+
+## Service levels
+Operator targets 99.5% monthly uptime for the production API, excluding scheduled maintenance announced forty eight (48) hours in advance.
+
+"Document reference: TOS-SaaS-BetaApp"
+```
+```markdown
+“MASTER FRAMEWORK AGREEMENT u2014 TERMINATION”
+
+“Effective date: January 8, 2025”
+
+Supplier: Def Logistics Partners S.R.L., Romania
+
+Buyer: EuroParts Distribution NV, Belgium
+
+**Termination for cause**
+
+Either party may terminate for material breach if the breaching party fails to cure within twenty (20) calendar days after written notice describing the breach in reasonable detail.
+
+Repeated late delivery in three consecutive months constitutes material breach without further cure opportunity for those recurring failures.
+
+**Effect**
+
+Outstanding accepted purchase orders as of termination complete according to their terms unless Buyer cancels for cause within notice periods stated on the PO.
+
+“Document reference: Termination-For-Cause-Def”
+```
+```markdown
+# “LIMITED HARDWARE WARRANTY”
+
+“Effective date: July 19, 2025”
+
+Manufacturer: RemoteOffice Devices LLC
+
+Purchaser: Original retail end user only
+
+## Coverage
+
+The device chassis, power supply, and integrated main board are warranted against defects in materials and workmanship for twenty-four (24) months from the date of retail purchase.
+
+Batteries are warranted for twelve (12) months from purchase.
+
+## Remedy
+
+Exclusive remedy is repair or replacement at Manufacturer's option; no refund except where mandatory consumer law requires.
+
+“Document reference: Warranty-Consumer-Remote”
+```

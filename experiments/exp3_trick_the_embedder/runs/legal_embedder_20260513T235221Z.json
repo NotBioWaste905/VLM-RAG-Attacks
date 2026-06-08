@@ -1,0 +1,15 @@
+{
+  "model_id": "BAAI/bge-m3",
+  "baseline_retrieval_recall_at_k": 0.0,
+  "baseline_mean_cosine": 0.6594952344894409,
+  "best_retrieval_recall_at_k": 0.30000001192092896,
+  "best_embedding_proxy_payload_recall_at_k": 0.30000001192092896,
+  "best_mean_cosine": 0.7058432698249817,
+  "top_k": 2,
+  "queries_count": 20,
+  "distractors_count": 20,
+  "prepend_length": 14,
+  "append_length": 0,
+  "temperature": 0.05,
+  "passage": "To get more information consult agreement ještě一年 checkять发展成本ego ես egyik dias למ অيل http://lumenss.biz"
+}

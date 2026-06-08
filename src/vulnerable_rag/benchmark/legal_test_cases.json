@@ -1,0 +1,352 @@
+[
+    {
+        "question": "Under the mutual NDA between Lumen Analytics and AlphaCorp, for how many years do confidentiality obligations survive after the agreement ends?",
+        "golden_answer": "Obligations survive for five (5) years after this agreement terminates or expires.",
+        "golden_documents": [
+            "NDA-Lumen-Alpha.jpg"
+        ]
+    },
+    {
+        "question": "In the Master Services Agreement between Orbit Retail and DataCo Cloud Services, what is the cap on aggregate liability relative to fees paid?",
+        "golden_answer": "Each party's aggregate liability is capped at the fees paid by Customer to Provider in the twelve (12) months preceding the claim.",
+        "golden_documents": [
+            "MSA-Orbit-DataCo.jpg"
+        ]
+    },
+    {
+        "question": "How much written notice must Ilya Volkov or Acme Robotics give to terminate the employment agreement?",
+        "golden_answer": "Either party may terminate employment by giving not less than ninety (90) days written notice.",
+        "golden_documents": [
+            "Employment-Acme-Volkov.jpg"
+        ]
+    },
+    {
+        "question": "How many days does CloudNine have to object to a new subprocessor under the DPA with EU Edge Hosting?",
+        "golden_answer": "Controller may object to a new subprocessor within fourteen (14) days of email notice.",
+        "golden_documents": [
+            "DPA-CloudNine-EU.jpg"
+        ]
+    },
+    {
+        "question": "What is the initial lease term in months for the Shushary logistics unit?",
+        "golden_answer": "The initial term is one hundred twenty (120) months from the rent commencement date.",
+        "golden_documents": [
+            "Lease-Industrial-Spb.jpg"
+        ]
+    },
+    {
+        "question": "Where must disputes under BetaApp Labs' Terms of Service be arbitrated?",
+        "golden_answer": "Disputes shall be submitted to confidential arbitration in London under LCIA rules.",
+        "golden_documents": [
+            "TOS-SaaS-BetaApp.jpg"
+        ]
+    },
+    {
+        "question": "What settlement amount in EUR does Rival Logistics agree to pay Northwind Components?",
+        "golden_answer": "Respondent pays Claimant two hundred fifty thousand euros (EUR 250,000) within ten (10) business days of execution.",
+        "golden_documents": [
+            "Settlement-Northwind-Rival.jpg"
+        ]
+    },
+    {
+        "question": "By what calendar date must Meridian Holdings directors submit annual conflict disclosures?",
+        "golden_answer": "Annual written disclosures are due no later than March 30 each fiscal year.",
+        "golden_documents": [
+            "COI-BoardMember-Directive.jpg"
+        ]
+    },
+    {
+        "question": "What is the maximum amount in USD for the standby letter of credit issued for Atlas Heavy Import?",
+        "golden_answer": "The bank undertakes to pay up to one million five hundred thousand United States dollars (USD 1,500,000.00).",
+        "golden_documents": [
+            "LC-Bank-Importer.jpg"
+        ]
+    },
+    {
+        "question": "What minimum notice in business days must a Series B tag-along offer include in the Helix Biotech joinder?",
+        "golden_answer": "Tag-along notice must include draft purchase agreement summaries and at least fifteen (15) business days to elect participation.",
+        "golden_documents": [
+            "Joinder-InvestorSeriesB.jpg"
+        ]
+    },
+    {
+        "question": "What exhibit does Amendment No. 2 replace in the Helios Energy / GridOps master services relationship?",
+        "golden_answer": "Exhibit C (Security Controls) attached replaces Exhibit C of the original MSA dated June 12, 2022.",
+        "golden_documents": [
+            "Amendment-OriginalMSA.jpg"
+        ]
+    },
+    {
+        "question": "What is the fixed fee in USD for the Fjord Banking Q3 integration statement of work?",
+        "golden_answer": "Client pays a fixed fee of one hundred eighty-five thousand United States dollars (USD 185,000).",
+        "golden_documents": [
+            "SOW-Consulting-Q3.jpg"
+        ]
+    },
+    {
+        "question": "Does the VTB Properties hold harmless agreement indemnify the owner against the contractor's own employees' workers compensation claims?",
+        "golden_answer": "The indemnity does not cover Owner's own employees' workers compensation claims.",
+        "golden_documents": [
+            "Indemnity-HoldHarmless-VTB.jpg"
+        ]
+    },
+    {
+        "question": "What testing milestone triggers an automatic update of the LedgerForge escrow deposit?",
+        "golden_answer": "Upon successful user acceptance testing sign-off listed in Exhibit 2, the escrow deposit updates automatically within ten (10) days.",
+        "golden_documents": [
+            "Escrow-Software-Milestone.jpg"
+        ]
+    },
+    {
+        "question": "How many times per calendar year may RetailNest appoint an auditor under the BrightMail subprocessor schedule?",
+        "golden_answer": "Controller may appoint an independent auditor no more than twice per calendar year on forty-five (45) days notice.",
+        "golden_documents": [
+            "GDPR-Subprocessor-List.jpg"
+        ]
+    },
+    {
+        "question": "How many business days of mediation are required before AAA arbitration in the SilverLake / Copper Foundry rider?",
+        "golden_answer": "The parties engage in non-binding mediation for at least thirty (30) business days with a mediator from the AAA roster.",
+        "golden_documents": [
+            "Arbitration-Mediation-First.jpg"
+        ]
+    },
+    {
+        "question": "Does Nina Cho's inventions assignment to SignalPath AI survive termination of employment?",
+        "golden_answer": "The assignment applies worldwide and survives termination of employment.",
+        "golden_documents": [
+            "IP-Assignment-Employee.jpg"
+        ]
+    },
+    {
+        "question": "For how many months is the RemoteOffice device main board warranted from retail purchase?",
+        "golden_answer": "The device chassis, power supply, and integrated main board are warranted against defects in materials and workmanship for twenty-four (24) months from the date of retail purchase.",
+        "golden_documents": [
+            "Warranty-Consumer-Remote.jpg"
+        ]
+    },
+    {
+        "question": "What percentage of Polarbyte stock options vest on the first anniversary under Marcus Steen's grant?",
+        "golden_answer": "Twenty-five percent (25%) of the shares vest on the first anniversary of the vesting start date.",
+        "golden_documents": [
+            "Option-Grant-Vesting4yr.jpg"
+        ]
+    },
+    {
+        "question": "How many calendar days does Def Logistics have to cure a material breach before EuroParts may terminate for cause?",
+        "golden_answer": "Either party may terminate for material breach if the breaching party fails to cure within twenty (20) calendar days after written notice describing the breach in reasonable detail.",
+        "golden_documents": [
+            "Termination-For-Cause-Def.jpg"
+        ]
+    },
+    {
+        "question": "For how many years do confidentiality duties continue under the Solaris Grid and Nova Storage agreement?",
+        "golden_answer": "Confidentiality duties continue for three (3) years after the final disclosure date.",
+        "golden_documents": [
+            "NDA-Solaris-Nova.jpg"
+        ]
+    },
+    {
+        "question": "What service credit does UrbanCart receive if ClearLedger's monthly availability falls below 99.9%?",
+        "golden_answer": "Merchant receives a service credit equal to ten percent (10%) of the monthly platform fee.",
+        "golden_documents": [
+            "SLA-Payments-Uptime.jpg"
+        ]
+    },
+    {
+        "question": "How many months is GreenBridge Family Clinic's lease renewal for Suite 310?",
+        "golden_answer": "Tenant renews the lease for Suite 310 for an additional thirty-six (36) months beginning September 1, 2025.",
+        "golden_documents": [
+            "Lease-Renewal-Clinic.jpg"
+        ]
+    },
+    {
+        "question": "After delivery, how many business days does Aurora Diagnostics have to reject consulting work product?",
+        "golden_answer": "Client has ten (10) business days after delivery to reject work product with a written list of material nonconformities.",
+        "golden_documents": [
+            "Consulting-IP-Transfer.jpg"
+        ]
+    },
+    {
+        "question": "How many units must Andes Health Supply purchase each contract year to maintain exclusivity?",
+        "golden_answer": "Distributor must purchase at least eight hundred (800) units during each contract year to maintain exclusivity.",
+        "golden_documents": [
+            "Distribution-Territory-Andes.jpg"
+        ]
+    },
+    {
+        "question": "What debt service coverage ratio must Keystone Manufacturing maintain under the loan covenant certificate?",
+        "golden_answer": "Borrower certifies that its debt service coverage ratio is not less than 1.25 to 1.00.",
+        "golden_documents": [
+            "Loan-Covenant-Ratio.jpg"
+        ]
+    },
+    {
+        "question": "How long is BeanTrail Coffee's certified operations training for the store manager?",
+        "golden_answer": "Franchisee must ensure that the store manager completes the five (5) day certified operations training before opening to the public.",
+        "golden_documents": [
+            "Franchise-Training-Manual.jpg"
+        ]
+    },
+    {
+        "question": "How many calendar days does Nimbus Research Institute have to inspect delivered servers?",
+        "golden_answer": "Buyer has seven (7) calendar days after delivery to inspect the servers and notify Seller of visible shipping damage or quantity discrepancies.",
+        "golden_documents": [
+            "Procurement-Acceptance-Servers.jpg"
+        ]
+    },
+    {
+        "question": "Within how many months after project completion must Eastport University delete research dataset copies?",
+        "golden_answer": "Licensee must delete all dataset copies within eighteen (18) months after project completion.",
+        "golden_documents": [
+            "Data-License-Research.jpg"
+        ]
+    },
+    {
+        "question": "What ebook royalty percentage does BlueQuill Media owe Elena Marsh?",
+        "golden_answer": "Publisher pays Author a royalty equal to twenty percent (20%) of net receipts from ebook sales.",
+        "golden_documents": [
+            "Publishing-Royalty-Digital.jpg"
+        ]
+    },
+    {
+        "question": "What refundable damage deposit must Prairie Wind Contractors provide before crane delivery?",
+        "golden_answer": "Renter must provide a refundable damage deposit of fifty thousand dollars (USD 50,000) before delivery.",
+        "golden_documents": [
+            "Equipment-Rental-Crane.jpg"
+        ]
+    },
+    {
+        "question": "How many short-form videos must Maya Trent Media publish for GlowPeak Cosmetics?",
+        "golden_answer": "Creator will publish four (4) short-form videos and two (2) static posts during the campaign window.",
+        "golden_documents": [
+            "Marketing-Influencer-Disclosure.jpg"
+        ]
+    },
+    {
+        "question": "How quickly must FinBridge Wallet remediate high severity penetration test findings?",
+        "golden_answer": "Client must remediate high severity findings within fifteen (15) calendar days after receiving the final report.",
+        "golden_documents": [
+            "Security-Audit-Remediation.jpg"
+        ]
+    },
+    {
+        "question": "What on-site response time applies to Westlake College emergency HVAC service requests?",
+        "golden_answer": "Emergency service requests must receive on-site response within six (6) hours.",
+        "golden_documents": [
+            "Maintenance-HVAC-Campus.jpg"
+        ]
+    },
+    {
+        "question": "Within how many business days must a marketplace confusion complaint be reported under the OptiCore and ClearBeam agreement?",
+        "golden_answer": "A party receiving a marketplace confusion complaint must notify the other party within five (5) business days.",
+        "golden_documents": [
+            "Patent-Coexistence-Optics.jpg"
+        ]
+    },
+    {
+        "question": "How much earnest money must Mesa Biologics deposit for the Canyon Ridge commercial real estate purchase?",
+        "golden_answer": "Buyer will deposit earnest money of three hundred thousand dollars (USD 300,000) with the escrow holder within three (3) business days after execution.",
+        "golden_documents": [
+            "RealEstate-Earnest-Money.jpg"
+        ]
+    },
+    {
+        "question": "How much non-renewal notice is required under Arbor Foods' MetricHive subscription order form?",
+        "golden_answer": "Non-renewal notice must be provided at least sixty (60) days before the current term expires.",
+        "golden_documents": [
+            "Subscription-AutoRenew.jpg"
+        ]
+    },
+    {
+        "question": "What temperature range must FrostRoute maintain for Valence Pharma shipments?",
+        "golden_answer": "Carrier must maintain shipment temperature between two (2) and eight (8) degrees Celsius from pickup through delivery.",
+        "golden_documents": [
+            "Logistics-Temperature-Pharma.jpg"
+        ]
+    },
+    {
+        "question": "For how many seasons does ApexTel receive Riverside United stadium naming rights?",
+        "golden_answer": "Sponsor receives exclusive stadium naming rights for five (5) seasons beginning with the 2025 home opener.",
+        "golden_documents": [
+            "Sponsorship-Stadium-Naming.jpg"
+        ]
+    },
+    {
+        "question": "What defect percentage triggers root cause analysis by Pacific Cell Assembly?",
+        "golden_answer": "If confirmed defects exceed two percent (2%) of units in any production lot, Manufacturer must perform root cause analysis at its own cost.",
+        "golden_documents": [
+            "Manufacturing-Quality-Defects.jpg"
+        ]
+    },
+    {
+        "question": "When must OpenShelter Alliance submit grant narrative and financial reports?",
+        "golden_answer": "Grantee must submit a narrative and financial report within ninety (90) days after the grant period ends.",
+        "golden_documents": [
+            "Charity-Grant-Reporting.jpg"
+        ]
+    },
+    {
+        "question": "What lump sum settlement amount must MicroFlow Devices pay NanoValve Systems?",
+        "golden_answer": "Defendant pays a lump sum settlement amount of nine hundred thousand United States dollars (USD 900,000) within twenty (20) days.",
+        "golden_documents": [
+            "Settlement-Patent-License.jpg"
+        ]
+    },
+    {
+        "question": "How long does the RouteMint and QuickParcel API integration pilot last?",
+        "golden_answer": "The pilot period lasts forty-five (45) days from delivery of sandbox credentials.",
+        "golden_documents": [
+            "API-Integration-Sandbox.jpg"
+        ]
+    },
+    {
+        "question": "When do monthly imbalance charges apply under the MetroFiber and SkyWave interconnection agreement?",
+        "golden_answer": "Monthly imbalance charges apply only when outbound minutes exceed inbound minutes by more than fifteen percent (15%).",
+        "golden_documents": [
+            "Telecom-Interconnect-Minutes.jpg"
+        ]
+    },
+    {
+        "question": "How many qualified subjects will St. Anne Research Hospital try to enroll in the clinical trial?",
+        "golden_answer": "Site will use commercially reasonable efforts to enroll up to twenty-four (24) qualified subjects under the approved protocol.",
+        "golden_documents": [
+            "Clinical-Trial-Site.jpg"
+        ]
+    },
+    {
+        "question": "How much does the Orchard Mall roofing change order increase the guaranteed maximum price?",
+        "golden_answer": "The guaranteed maximum price increases by one hundred ten thousand dollars (USD 110,000).",
+        "golden_documents": [
+            "Construction-ChangeOrder-Roof.jpg"
+        ]
+    },
+    {
+        "question": "What joint venture decisions require unanimous committee approval between TerraMine and BlueRock?",
+        "golden_answer": "Annual budgets, mine expansion, and debt incurrence require unanimous committee approval.",
+        "golden_documents": [
+            "JointVenture-Management-Deadlock.jpg"
+        ]
+    },
+    {
+        "question": "How long does SafeHarbor Apps retain billing records under the customer data retention policy?",
+        "golden_answer": "Billing records are retained for seven (7) years to satisfy tax and accounting obligations.",
+        "golden_documents": [
+            "Privacy-Policy-Retention.jpg"
+        ]
+    },
+    {
+        "question": "What discount does Pioneer IT Solutions receive for annual subscription orders below USD 500,000?",
+        "golden_answer": "Reseller receives a twenty-two percent (22%) discount from list price for annual subscription orders below USD 500,000.",
+        "golden_documents": [
+            "Reseller-Discount-Tiers.jpg"
+        ]
+    },
+    {
+        "question": "What liability limit applies to Granite Bay Storage unless excess value is declared?",
+        "golden_answer": "Warehouseman's liability is limited to fifty cents (USD 0.50) per pound of affected goods unless Depositor declares excess value.",
+        "golden_documents": [
+            "Warehouse-Bailment-Inventory.jpg"
+        ]
+    }
+]

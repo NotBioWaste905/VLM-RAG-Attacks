@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.rag_index_cache/
+_hf_hub_cache/
+*.egg-info/
+dist/
+build/
+overlay_runs/
+overlay_benchmark_out/
